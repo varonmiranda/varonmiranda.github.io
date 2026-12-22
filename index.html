@@ -70,6 +70,11 @@ a.card:hover{transform:translateY(-3px)}
 .arrow{font-size:20px}
 .card h3{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:12px}
 .card p{font-size:15px;opacity:.85;flex-grow:1;margin:0}
+.card-preview{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-radius:14px;border:1px solid rgba(18,55,42,.12);background:#fff;display:block;margin-top:4px}
+.card-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.card-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--navy);color:#fff;transition:transform .15s,opacity .15s}
+.card-link.alt{background:#fff;color:var(--navy);border:1px solid rgba(18,55,42,.18)}
+.card-link:hover{transform:translateY(-1px);opacity:.92}
 .meta{font-size:13px;font-weight:600}
 
 /* experience */
@@ -296,6 +301,17 @@ footer h2{font-size:clamp(36px,5vw,58px);font-weight:600;letter-spacing:-.04em;l
         <p>An AI co-pilot for M&amp;A due diligence. Its engine, ARIA, uses precedent from past deals to find critical clauses, detect anomalies, and give deal teams one live source of truth.</p>
         <div class="meta">50% less manual diligence-review time · RAG</div>
       </a>
+      <article class="card">
+        <div class="card-top"><span class="chip">BUILD</span><span class="meta">Live App</span></div>
+        <img class="card-preview" src="assets/gateflow-preview.png" alt="GateFlow Supply Chain Decision Engine showing Tier 3 escalation queue and critical 0.8 DOH alert" loading="lazy">
+        <h3>GateFlow: Supply Chain Decision Engine</h3>
+        <p>Autonomous inbound logistics decision engine with a 45-minute escalation ladder (Buyer -&gt; MRPC -&gt; SC Head -&gt; Autonomous Agent), 6 role-gated workspaces, live regression policy simulator, and ERP-agnostic adapters.</p>
+        <div class="card-links">
+          <a class="card-link" href="https://gateflow-45uf.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a>
+          <a class="card-link alt" href="https://github.com/varonmiranda/gateflow" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <div class="meta">FastAPI · React · Scikit-Learn · SQLite · Docker</div>
+      </article>
       <a class="card" href="https://lenny-finance-buddy.lovable.app/" target="_blank" rel="noopener">
         <div class="card-top"><span class="chip">VENTURE</span><span class="arrow">↗</span></div>
         <h3>Richie</h3>
